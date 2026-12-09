@@ -142,6 +142,10 @@ right.
 
 ---
 
+## Support
+
+This fork is free and stays free. If it saves you time, you can buy me a coffee on [Ko-fi](https://ko-fi.com/senseiissei).
+
 ## Credit and licence
 
 This is a fork of [MercySF_Dashboard by dandulox](https://github.com/dandulox/MercySF_Dashboard),
